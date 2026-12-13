@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quick Notes</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main>
+    <h1>Quick Notes</h1>
+    <p class="intro">A simple place to write and keep your thoughts.</p>
+
+    <form id="note-form" novalidate>
+      <label for="note-text">New note</label>
+      <textarea id="note-text" rows="3" maxlength="1000"
+        placeholder="Write something..." aria-describedby="message"></textarea>
+      <button type="submit" id="save">Save</button>
+      <p id="message" class="muted" role="status" aria-live="polite"></p>
+    </form>
+
+    <section aria-labelledby="saved-heading">
+      <h2 id="saved-heading">Saved notes</h2>
+      <p id="empty" class="muted">No notes yet.</p>
+      <ul id="notes"></ul>
+    </section>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
